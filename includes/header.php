@@ -1,6 +1,5 @@
 <?php include("includes/config.php"); ?>
 
-
 <?php
 // Varje sida sätter $title innan header.php inkluderas
 $title = $title ?? "Min bucketlist";
