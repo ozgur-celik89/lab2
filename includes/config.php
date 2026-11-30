@@ -1,0 +1,17 @@
+<?php
+
+$devoMode = true;
+
+if ($devoMode) {
+// Aktivera felmeddelanden
+error_reporting(-1);
+ini_set("display_errors", 1);
+}
+
+//Aktivera stöd för klassfiler
+spl_autoload_register(function ($class_name) {
+    include 'classes/' . $class_name . '.class.php';
+});
+
+
+

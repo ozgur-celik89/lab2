@@ -1,6 +1,9 @@
+<?php include("includes/config.php"); ?>
+
+
 <?php
-// Varje sida sätter $page_title innan header.php inkluderas
-$page_title = $page_title ?? "Min bucketlist";
+// Varje sida sätter $title innan header.php inkluderas
+$title = $title ?? "Min bucketlist";
 
 // Filnamnet på sidan som visas, används för att markera aktiv länk i menyn
 $current_page = basename($_SERVER["PHP_SELF"]);
@@ -18,7 +21,7 @@ $menu = [
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title><?= $page_title ?> | Min bucketlist</title>
+  <title><?= $title ?> | Min bucketlist</title>
   <link rel="stylesheet" href="css/stylesheet.css">
 </head>
 <body>
