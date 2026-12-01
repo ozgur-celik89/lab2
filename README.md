@@ -4,7 +4,7 @@ En webbplats byggd med HTML, CSS, objektorienterad PHP och MySQL/MariaDB, gjord 
 
 På webbplatsen kan man lägga till, visa och radera saker i en bucketlist, alltså mål och drömmar man vill uppnå under sin livstid.
 
-**Publicerad webbplats:** _länk läggs till efter publicering_
+**Publicerad webbplats:** (https://lab2.dollar.se/index.php)
 
 ## Funktioner
 
