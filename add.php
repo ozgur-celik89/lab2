@@ -17,22 +17,24 @@ if (isset($_POST["name"])) {
   $description = trim($_POST["description"]);
   $priority = $_POST["priority"];
 
+  $bucketlist = new Bucketlist();
+
   // Kontrollera input
   $errors = [];
 
-  if ($name == "") {
+  if (!$bucketlist->setName($name)) {
     array_push($errors, "Ange ett namn");
   }
-  if ($description == "") {
+  if (!$bucketlist->setDescription($description)) {
     array_push($errors, "Ange en beskrivning");
   }
-  if ($priority == "") {
+  if (!$bucketlist->setPriority($priority)) {
     array_push($errors, "Välj en prioritet");
   }
 
-  if (count($errors) == 0) {
-    // Inga fel
-    echo "<p class='success'>Allt ok!</p>";
+  // Anropa metod för att lagra
+  if ($bucketlist->addItem($name, $description, $priority)) {
+    echo "<p class='success'>Tillagd i bucketlistan!</p>";
 
     // Töm formuläret igen
     $name = "";
