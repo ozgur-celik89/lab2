@@ -13,5 +13,14 @@ spl_autoload_register(function ($class_name) {
     include 'classes/' . $class_name . '.class.php';
 });
 
-
+// Databasinställningar
+if ($devoMode) {
+  // Lokalt i XAMPP
+  define("DBHOST", "localhost");
+  define("DBUSER", "root");
+  define("DBPASS", "");
+  define("DBDATABASE", "labb2");
+} else {
+  // Vid publicering
+}
 
