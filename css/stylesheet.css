@@ -116,6 +116,32 @@ button {
   background-color: #c6f6d5;
 }
 
+/* ===== Bucketlist ===== */
+.item {
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border-radius: 4px;
+  background-color: #fff;
+}
+
+.item h2 {
+  margin: 0;
+}
+
+.info {
+  font-size: 0.9rem;
+  color: #4a5568;
+}
+
+.item form {
+  display: block;
+}
+
+.item button {
+  margin-top: 0;
+  background-color: #c53030;
+}
+
 /* ===== Footer ===== */
 footer {
   padding: 1rem;
