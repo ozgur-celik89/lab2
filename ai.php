@@ -15,5 +15,7 @@ som jag ville ha. Jag skapade strukturen jag ville ha på mapparna och vart alla
 <p>Men som student, så blir man orolig, så bra, snabb och effektiv som claude är, tänker man om 
 programmerare kommer behövas framöver? Och den takt som utvecklingen går, så kanske programmeringsjobb kommer försvinna framöver. Det är bara de tankarna jag har.</p>
 
+<p> Jag lät även AI ändra readme.MD till README.MD
+
 
 <?php include("includes/footer.php"); ?>
